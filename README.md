@@ -1,54 +1,57 @@
-
 # Hi, I'm Surbhi Shekhawat 👋
 
-Cybersecurity graduate based in Melbourne, Australia, with an interest in security operations, vulnerability assessment, incident response, and penetration testing.
+### Cybersecurity Graduate | SOC • Vulnerability Management • Incident Response
 
-I am currently building practical cybersecurity labs to strengthen my technical skills and demonstrate how I investigate, document, and respond to security issues.
+I'm a Melbourne-based cybersecurity graduate from **La Trobe University**. I enjoy turning technical security work into clear findings, practical remediation steps, and professional documentation.
 
-## Current Focus
+My current goal is an entry-level opportunity in **security operations, IT support, vulnerability management, or cyber consulting**, where I can continue developing hands-on experience.
 
-- Security monitoring and incident investigation
-- Vulnerability scanning and risk assessment
-- Network traffic analysis
-- Python automation for cybersecurity
-- Clear and professional security reporting
+[![Portfolio](https://img.shields.io/badge/View_My_Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://surbhi-cybersecurity.shekhawat-surbhi03.chatgpt.site)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surbhi-shekhawat-51415b268/)
 
-## Tools and Technologies
+## Featured Work
 
-- Nmap
-- Wireshark
-- Nessus
-- Splunk
-- Metasploit
-- Kali Linux
-- Python
-- Windows and Linux
+| Project | What I worked on | Evidence |
+|---|---|---|
+| **ORBIT Attack-Surface Management Platform** | Scrum/UX contribution to a team-built platform for asset visibility, alerts, executive reporting, and remediation planning | [Read the case study](https://surbhi-cybersecurity.shekhawat-surbhi03.chatgpt.site#projects) |
+| **Vulnerability Assessment Lab** | Rebuilding an authorised Kali Linux and Metasploitable 2 lab using Nmap and Nessus, with prioritised findings and remediation guidance | Repository in progress |
+| **SOC Investigation Lab** | Developing a Splunk-based investigation workflow for triage, timeline analysis, and incident reporting | Planned |
+| **Web Application Security Lab** | Building a controlled testing workflow covering reconnaissance, validation, risk explanation, and remediation | Planned |
 
-## Portfolio Projects
+## Technical Toolkit
 
-My practical cybersecurity projects and investigation reports will be added here as they are completed.
+**Security:** Nmap • Wireshark • Nessus/OpenVAS • Splunk • Metasploit  
+**Systems:** Kali Linux • Windows • Linux • VirtualBox  
+**Development:** Python • JavaScript • React • Next.js • Git/GitHub  
+**Ways of working:** Vulnerability prioritisation • Incident documentation • Risk communication • Agile/Scrum
+
+## How I Document Projects
+
+Each completed repository will include:
+
+- scope, ethics, and lab boundaries;
+- architecture and setup instructions;
+- methodology and commands used;
+- sanitised screenshots or output;
+- findings with severity and business impact;
+- remediation recommendations;
+- lessons learned and next steps.
+
+## Currently Building
+
+I'm rebuilding my **Vulnerability Assessment Lab** from the ground up so the evidence is reproducible and the documentation reflects work I can confidently explain in an interview.
+
+> All security testing shown in my repositories is performed only in authorised, isolated lab environments.
 
 ## Education
 
 **Bachelor of Cybersecurity**  
 La Trobe University, Melbourne  
-Completed May 2026
+Completed June 2026
 
-## Connect With Me
+## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/surbhi-shekhawat)
-- Email: shekhawat.surbhi03@gmail.com
-<!--
-**shekhawatsurbhi03-bit/shekhawatsurbhi03-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Portfolio:** [surbhi-cybersecurity.shekhawat-surbhi03.chatgpt.site](https://surbhi-cybersecurity.shekhawat-surbhi03.chatgpt.site)
+- **LinkedIn:** [Surbhi Shekhawat](https://www.linkedin.com/in/surbhi-shekhawat-51415b268/)
+- **Email:** [shekhawat.surbhi03@gmail.com](mailto:shekhawat.surbhi03@gmail.com)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
