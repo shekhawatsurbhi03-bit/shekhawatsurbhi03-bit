@@ -1,57 +1,28 @@
-# Hi, I'm Surbhi Shekhawat 👋
+# Surbhi Shekhawat
 
-### Cybersecurity Graduate | SOC • Vulnerability Management • Incident Response
+Cybersecurity graduate based in Melbourne | IT support, SOC and vulnerability management
 
-I'm a Melbourne-based cybersecurity graduate from **La Trobe University**. I enjoy turning technical security work into clear findings, practical remediation steps, and professional documentation.
+Bachelor of Cybersecurity, La Trobe University — completed June 2026. Customer-facing stadium operations at Delaware North since 2023.
 
-My current goal is an entry-level opportunity in **security operations, IT support, vulnerability management, or cyber consulting**, where I can continue developing hands-on experience.
+[Portfolio](https://shekhawatsurbhi03-bit.github.io/) • [Resume](https://shekhawatsurbhi03-bit.github.io/Surbhi-Shekhawat-Resume.pdf) • [LinkedIn](https://www.linkedin.com/in/surbhi-shekhawat-51415b268/)
 
-[![Portfolio](https://img.shields.io/badge/View_My_Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://surbhi-cybersecurity.shekhawat-surbhi03.chatgpt.site)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surbhi-shekhawat-51415b268/)
+## Featured evidence
 
-## Featured Work
-
-| Project | What I worked on | Evidence |
+| Project | Scope | Status |
 |---|---|---|
-| **ORBIT Attack-Surface Management Platform** | Scrum/UX contribution to a team-built platform for asset visibility, alerts, executive reporting, and remediation planning | [Read the case study](https://surbhi-cybersecurity.shekhawat-surbhi03.chatgpt.site#projects) |
-| **Vulnerability Assessment Lab** | Rebuilding an authorised Kali Linux and Metasploitable 2 lab using Nmap and Nessus, with prioritised findings and remediation guidance | Repository in progress |
-| **SOC Investigation Lab** | Developing a Splunk-based investigation workflow for triage, timeline analysis, and incident reporting | Planned |
-| **Web Application Security Lab** | Building a controlled testing workflow covering reconnaissance, validation, risk explanation, and remediation | Planned |
+| [SOC authentication triage](https://github.com/shekhawatsurbhi03-bit/soc-monitoring-splunk) | 18 synthetic authentication events, Python analysis, output, decision and limitations | Guided practice prepared November 2026; output verified and published December 2026 |
+| [ORBIT attack surface management](https://github.com/shekhawatsurbhi03-bit/orbit-attack-surface-management) | Four-person 2026 capstone; Scrum coordination, UX and reporting | Completed prototype using representative data |
+| [Vulnerability assessment](https://github.com/shekhawatsurbhi03-bit/vulnerability-assessment-lab) | 2025 university coursework; risk prioritisation and remediation reporting | Academic summary; original evidence unavailable |
+| [Penetration testing coursework](https://github.com/shekhawatsurbhi03-bit/penetration-testing-lab) | Academic security testing and defensive recommendations | Original evidence unavailable |
 
-## Technical Toolkit
+The new SOC exercise is separate from university Splunk coursework. It was run offline in Python, not Splunk; no production incident or remediation was claimed.
 
-**Security:** Nmap • Wireshark • Nessus/OpenVAS • Splunk • Metasploit  
-**Systems:** Kali Linux • Windows • Linux • VirtualBox  
-**Development:** Python • JavaScript • React • Next.js • Git/GitHub  
-**Ways of working:** Vulnerability prioritisation • Incident documentation • Risk communication • Agile/Scrum
+## Skills
 
-## How I Document Projects
+Windows, Linux, TCP/IP, DNS, Wireshark, Nessus, Nmap, Splunk, Python, React, Vite, Git, technical reporting and Agile/Scrum.
 
-Each completed repository will include:
+## Current focus
 
-- scope, ethics, and lab boundaries;
-- architecture and setup instructions;
-- methodology and commands used;
-- sanitised screenshots or output;
-- findings with severity and business impact;
-- remediation recommendations;
-- lessons learned and next steps.
+Practise the published authentication investigation, verify the reasoning and reproduce the analysis in a practice SIEM. Continue applying for graduate and entry-level support and security roles.
 
-## Currently Building
-
-I'm rebuilding my **Vulnerability Assessment Lab** from the ground up so the evidence is reproducible and the documentation reflects work I can confidently explain in an interview.
-
-> All security testing shown in my repositories is performed only in authorised, isolated lab environments.
-
-## Education
-
-**Bachelor of Cybersecurity**  
-La Trobe University, Melbourne  
-Completed June 2026
-
-## Contact
-
-- **Portfolio:** [surbhi-cybersecurity.shekhawat-surbhi03.chatgpt.site](https://surbhi-cybersecurity.shekhawat-surbhi03.chatgpt.site)
-- **LinkedIn:** [Surbhi Shekhawat](https://www.linkedin.com/in/surbhi-shekhawat-51415b268/)
-- **Email:** [shekhawat.surbhi03@gmail.com](mailto:shekhawat.surbhi03@gmail.com)
-
+Contact: [Email](mailto:shekhawat.surbhi03@gmail.com)
